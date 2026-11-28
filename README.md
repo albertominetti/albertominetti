@@ -47,7 +47,7 @@ The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.1-beta.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1-beta.1), today)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.11.11](https://github.com/openclaw/openclaw/releases/tag/v2026.11.11), today)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
