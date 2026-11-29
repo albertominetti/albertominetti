@@ -13,6 +13,9 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
+### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (1 day ago)
+
+Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
 ### [joaompinto/janito](https://github.com/joaompinto/janito) (1 week ago)
 
 AI Coding Agent with tools, MCP, and skills
@@ -22,32 +25,29 @@ Java kata: a REPL board game catalog with strategy-based commands and filters, C
 ### [meta-hackers/fairbuy](https://github.com/meta-hackers/fairbuy) (1 week ago)
 
 AI shopping research: describe what you need, refine preferences, and compare source-backed products and seller offers. Meta Hackathon project.
-### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (1 week ago)
+### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (2 weeks ago)
 
 Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
 ### [oliveres/node-red-contrib-levoit-purifier](https://github.com/oliveres/node-red-contrib-levoit-purifier) (2 weeks ago)
 
 
-### [passteque/gluetun](https://github.com/passteque/gluetun) (3 weeks ago)
-
-VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.
 ### [meta-hackers/fairbuy-sources-catalog](https://github.com/meta-hackers/fairbuy-sources-catalog) (3 weeks ago)
 
 FairBuy discovery source catalog: countries, verticals, seller/spec roles, and the published JSON consumed by the app.
-### [meta-hackers/fairbuy-alberto-demo](https://github.com/meta-hackers/fairbuy-alberto-demo) (4 weeks ago)
+### [passteque/gluetun](https://github.com/passteque/gluetun) (3 weeks ago)
+
+VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.
+### [meta-hackers/fairbuy-alberto-demo](https://github.com/meta-hackers/fairbuy-alberto-demo) (1 month ago)
 
 Interactive frontend-only FairBuy demo with synthetic products and scripted conversations
 ### [meta-hackers/fairbuy-alessandro-demo](https://github.com/meta-hackers/fairbuy-alessandro-demo) (1 month ago)
 
 FairBuy demo: shared core contract, deterministic ranking engine and NestJS API on synthetic fixtures
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) (1 month ago)
-
-The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.11.11](https://github.com/openclaw/openclaw/releases/tag/v2026.11.11), today)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.11.12](https://github.com/openclaw/openclaw/releases/tag/v2026.11.12), 1 day ago)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
@@ -62,7 +62,7 @@ VPN client in a thin Docker container for multiple VPN providers, written in Go,
 AI Coding Agent with tools, MCP, and skills
 
 
-### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.1.14](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.1.14), 1 week ago)
+### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.1.14](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.1.14), 2 weeks ago)
 
 Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
 
