@@ -13,10 +13,10 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
-### [albertominetti/adventofcode2026](https://github.com/albertominetti/adventofcode2026) (1 day ago)
+### [albertominetti/adventofcode2026](https://github.com/albertominetti/adventofcode2026) (today)
 
 Advent of Code 2026 solutions in Python
-### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (2 days ago)
+### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (3 days ago)
 
 Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
 ### [joaompinto/janito](https://github.com/joaompinto/janito) (1 week ago)
@@ -47,7 +47,7 @@ Interactive frontend-only FairBuy demo with synthetic products and scripted conv
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.11.13](https://github.com/openclaw/openclaw/releases/tag/v2026.11.13), today)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.1](https://github.com/openclaw/openclaw/releases/tag/v2026.12.1), today)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
@@ -67,7 +67,7 @@ AI Coding Agent with tools, MCP, and skills
 Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
 
 
-### [oliveres/node-red-contrib-levoit-purifier](https://github.com/oliveres/node-red-contrib-levoit-purifier) ([v0.3.1](https://github.com/oliveres/node-red-contrib-levoit-purifier/releases/tag/v0.3.1), 2 weeks ago)
+### [oliveres/node-red-contrib-levoit-purifier](https://github.com/oliveres/node-red-contrib-levoit-purifier) ([v0.3.1](https://github.com/oliveres/node-red-contrib-levoit-purifier/releases/tag/v0.3.1), 3 weeks ago)
 
 
 
