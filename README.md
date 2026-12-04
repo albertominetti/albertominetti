@@ -13,16 +13,16 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
-### [albertominetti/telegram-print-bot](https://github.com/albertominetti/telegram-print-bot) (today)
-
-Telegram bot that prints via CUPS
-### [albertominetti/adventofcode2026](https://github.com/albertominetti/adventofcode2026) (1 day ago)
-
-Advent of Code 2026 solutions in Python
-### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (4 days ago)
+### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (1 day ago)
 
 Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
-### [joaompinto/janito](https://github.com/joaompinto/janito) (1 week ago)
+### [albertominetti/telegram-print-bot](https://github.com/albertominetti/telegram-print-bot) (2 days ago)
+
+Telegram bot that prints via CUPS
+### [albertominetti/adventofcode2026](https://github.com/albertominetti/adventofcode2026) (3 days ago)
+
+Advent of Code 2026 solutions in Python
+### [joaompinto/janito](https://github.com/joaompinto/janito) (2 weeks ago)
 
 AI Coding Agent with tools, MCP, and skills
 ### [albertominetti/kata-repl-boardgame](https://github.com/albertominetti/kata-repl-boardgame) (2 weeks ago)
@@ -37,22 +37,22 @@ Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Ch
 ### [oliveres/node-red-contrib-levoit-purifier](https://github.com/oliveres/node-red-contrib-levoit-purifier) (3 weeks ago)
 
 
-### [meta-hackers/fairbuy-sources-catalog](https://github.com/meta-hackers/fairbuy-sources-catalog) (3 weeks ago)
-
-FairBuy discovery source catalog: countries, verticals, seller/spec roles, and the published JSON consumed by the app.
-### [passteque/gluetun](https://github.com/passteque/gluetun) (3 weeks ago)
+### [passteque/gluetun](https://github.com/passteque/gluetun) (4 weeks ago)
 
 VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.
+### [meta-hackers/fairbuy-sources-catalog](https://github.com/meta-hackers/fairbuy-sources-catalog) (4 weeks ago)
+
+FairBuy discovery source catalog: countries, verticals, seller/spec roles, and the published JSON consumed by the app.
 
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.2), today)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.2), 2 days ago)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 
-### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4-rc2](https://github.com/passteque/gluetun/releases/tag/v3.41.4-rc2), 1 week ago)
+### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4-rc2](https://github.com/passteque/gluetun/releases/tag/v3.41.4-rc2), 2 weeks ago)
 
 VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.
 
@@ -72,7 +72,7 @@ Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Ch
 
 
 
-### [meta-hackers/fairbuy](https://github.com/meta-hackers/fairbuy) ([v1.0.0](https://github.com/meta-hackers/fairbuy/releases/tag/v1.0.0), 4 weeks ago)
+### [meta-hackers/fairbuy](https://github.com/meta-hackers/fairbuy) ([v1.0.0](https://github.com/meta-hackers/fairbuy/releases/tag/v1.0.0), 1 month ago)
 
 AI shopping research: describe what you need, refine preferences, and compare source-backed products and seller offers. Meta Hackathon project.
 
