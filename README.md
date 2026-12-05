@@ -13,7 +13,7 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
-### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (1 day ago)
+### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (today)
 
 Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
 ### [albertominetti/telegram-print-bot](https://github.com/albertominetti/telegram-print-bot) (2 days ago)
@@ -47,7 +47,7 @@ FairBuy discovery source catalog: countries, verticals, seller/spec roles, and t
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.2), 2 days ago)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.3), today)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
