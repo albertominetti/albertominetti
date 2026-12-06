@@ -16,10 +16,13 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 ### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (1 day ago)
 
 Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
-### [albertominetti/telegram-print-bot](https://github.com/albertominetti/telegram-print-bot) (3 days ago)
+### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (3 days ago)
+
+Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
+### [albertominetti/telegram-print-bot](https://github.com/albertominetti/telegram-print-bot) (4 days ago)
 
 Telegram bot that prints via CUPS
-### [albertominetti/adventofcode2026](https://github.com/albertominetti/adventofcode2026) (4 days ago)
+### [albertominetti/adventofcode2026](https://github.com/albertominetti/adventofcode2026) (5 days ago)
 
 Advent of Code 2026 solutions in Python
 ### [joaompinto/janito](https://github.com/joaompinto/janito) (2 weeks ago)
@@ -31,9 +34,6 @@ Java kata: a REPL board game catalog with strategy-based commands and filters, C
 ### [meta-hackers/fairbuy](https://github.com/meta-hackers/fairbuy) (2 weeks ago)
 
 AI shopping research: describe what you need, refine preferences, and compare source-backed products and seller offers. Meta Hackathon project.
-### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (2 weeks ago)
-
-Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
 ### [oliveres/node-red-contrib-levoit-purifier](https://github.com/oliveres/node-red-contrib-levoit-purifier) (3 weeks ago)
 
 
@@ -47,7 +47,7 @@ FairBuy discovery source catalog: countries, verticals, seller/spec roles, and t
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.10.35](https://github.com/openclaw/openclaw/releases/tag/v2026.10.35), today)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.4](https://github.com/openclaw/openclaw/releases/tag/v2026.12.4), today)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
@@ -62,7 +62,7 @@ VPN client in a thin Docker container for multiple VPN providers, written in Go,
 AI Coding Agent with tools, MCP, and skills
 
 
-### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.1.14](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.1.14), 2 weeks ago)
+### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.1.14](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.1.14), 3 weeks ago)
 
 Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
 
@@ -77,7 +77,7 @@ Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Ch
 AI shopping research: describe what you need, refine preferences, and compare source-backed products and seller offers. Meta Hackathon project.
 
 
-### [joaompinto/janitoold](https://github.com/joaompinto/janitoold) ([v4.46.0](https://github.com/joaompinto/janitoold/releases/tag/v4.46.0), 1 month ago)
+### [joaompinto/janitoold](https://github.com/joaompinto/janitoold) ([v4.46.0](https://github.com/joaompinto/janitoold/releases/tag/v4.46.0), 2 months ago)
 
 Minimalistic LLM Client
 
