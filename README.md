@@ -13,19 +13,19 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
-### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (1 day ago)
-
-Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
-### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (4 days ago)
-
-Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
-### [joaompinto/janito](https://github.com/joaompinto/janito) (4 days ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) (1 day ago)
 
 AI Coding Agent with tools, MCP, and skills
-### [albertominetti/telegram-print-bot](https://github.com/albertominetti/telegram-print-bot) (5 days ago)
+### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (2 days ago)
+
+Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
+### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (5 days ago)
+
+Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
+### [albertominetti/telegram-print-bot](https://github.com/albertominetti/telegram-print-bot) (6 days ago)
 
 Telegram bot that prints via CUPS
-### [albertominetti/adventofcode2026](https://github.com/albertominetti/adventofcode2026) (6 days ago)
+### [albertominetti/adventofcode2026](https://github.com/albertominetti/adventofcode2026) (1 week ago)
 
 Advent of Code 2026 solutions in Python
 ### [albertominetti/kata-repl-boardgame](https://github.com/albertominetti/kata-repl-boardgame) (2 weeks ago)
@@ -47,9 +47,14 @@ VPN client in a thin Docker container for multiple VPN providers, written in Go,
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.4](https://github.com/openclaw/openclaw/releases/tag/v2026.12.4), 1 day ago)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.6](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6), today)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
+
+
+### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.55.0](https://github.com/joaompinto/janito/releases/tag/v4.55.0), 1 day ago)
+
+AI Coding Agent with tools, MCP, and skills
 
 
 ### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4-rc2](https://github.com/passteque/gluetun/releases/tag/v3.41.4-rc2), 2 weeks ago)
@@ -57,17 +62,12 @@ The AI that really does things. Any OS. Any Platform. The lobster way. 🦞
 VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.
 
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.54.0](https://github.com/joaompinto/janito/releases/tag/v4.54.0), 2 weeks ago)
-
-AI Coding Agent with tools, MCP, and skills
-
-
 ### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.1.14](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.1.14), 3 weeks ago)
 
 Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
 
 
-### [oliveres/node-red-contrib-levoit-purifier](https://github.com/oliveres/node-red-contrib-levoit-purifier) ([v0.3.1](https://github.com/oliveres/node-red-contrib-levoit-purifier/releases/tag/v0.3.1), 3 weeks ago)
+### [oliveres/node-red-contrib-levoit-purifier](https://github.com/oliveres/node-red-contrib-levoit-purifier) ([v0.3.1](https://github.com/oliveres/node-red-contrib-levoit-purifier/releases/tag/v0.3.1), 4 weeks ago)
 
 
 
