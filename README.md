@@ -13,28 +13,28 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) (1 day ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) (2 days ago)
 
 AI Coding Agent with tools, MCP, and skills
-### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (2 days ago)
+### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (3 days ago)
 
 Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
-### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (5 days ago)
+### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (6 days ago)
 
 Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
-### [albertominetti/telegram-print-bot](https://github.com/albertominetti/telegram-print-bot) (6 days ago)
+### [albertominetti/telegram-print-bot](https://github.com/albertominetti/telegram-print-bot) (1 week ago)
 
 Telegram bot that prints via CUPS
 ### [albertominetti/adventofcode2026](https://github.com/albertominetti/adventofcode2026) (1 week ago)
 
 Advent of Code 2026 solutions in Python
-### [albertominetti/kata-repl-boardgame](https://github.com/albertominetti/kata-repl-boardgame) (2 weeks ago)
+### [albertominetti/kata-repl-boardgame](https://github.com/albertominetti/kata-repl-boardgame) (3 weeks ago)
 
 Java kata: a REPL board game catalog with strategy-based commands and filters, CSV parsing via OpenCSV, and 95 JUnit 5 tests.
 ### [meta-hackers/fairbuy](https://github.com/meta-hackers/fairbuy) (3 weeks ago)
 
 AI shopping research: describe what you need, refine preferences, and compare source-backed products and seller offers. Meta Hackathon project.
-### [oliveres/node-red-contrib-levoit-purifier](https://github.com/oliveres/node-red-contrib-levoit-purifier) (4 weeks ago)
+### [oliveres/node-red-contrib-levoit-purifier](https://github.com/oliveres/node-red-contrib-levoit-purifier) (1 month ago)
 
 
 ### [meta-hackers/fairbuy-sources-catalog](https://github.com/meta-hackers/fairbuy-sources-catalog) (1 month ago)
@@ -47,12 +47,12 @@ VPN client in a thin Docker container for multiple VPN providers, written in Go,
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.6](https://github.com/openclaw/openclaw/releases/tag/v2026.12.6), today)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.7](https://github.com/openclaw/openclaw/releases/tag/v2026.12.7), 1 day ago)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.55.0](https://github.com/joaompinto/janito/releases/tag/v4.55.0), 1 day ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.56.0](https://github.com/joaompinto/janito/releases/tag/v4.56.0), 1 day ago)
 
 AI Coding Agent with tools, MCP, and skills
 
