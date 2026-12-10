@@ -13,13 +13,13 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) (2 days ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) (3 days ago)
 
 AI Coding Agent with tools, MCP, and skills
-### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (3 days ago)
+### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (4 days ago)
 
 Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
-### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (6 days ago)
+### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (1 week ago)
 
 Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
 ### [albertominetti/telegram-print-bot](https://github.com/albertominetti/telegram-print-bot) (1 week ago)
@@ -47,17 +47,17 @@ VPN client in a thin Docker container for multiple VPN providers, written in Go,
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.7](https://github.com/openclaw/openclaw/releases/tag/v2026.12.7), 1 day ago)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.8](https://github.com/openclaw/openclaw/releases/tag/v2026.12.8), 1 day ago)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.56.0](https://github.com/joaompinto/janito/releases/tag/v4.56.0), 1 day ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.56.0](https://github.com/joaompinto/janito/releases/tag/v4.56.0), 2 days ago)
 
 AI Coding Agent with tools, MCP, and skills
 
 
-### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4-rc2](https://github.com/passteque/gluetun/releases/tag/v3.41.4-rc2), 2 weeks ago)
+### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4-rc2](https://github.com/passteque/gluetun/releases/tag/v3.41.4-rc2), 3 weeks ago)
 
 VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.
 
@@ -67,7 +67,7 @@ VPN client in a thin Docker container for multiple VPN providers, written in Go,
 Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
 
 
-### [oliveres/node-red-contrib-levoit-purifier](https://github.com/oliveres/node-red-contrib-levoit-purifier) ([v0.3.1](https://github.com/oliveres/node-red-contrib-levoit-purifier/releases/tag/v0.3.1), 4 weeks ago)
+### [oliveres/node-red-contrib-levoit-purifier](https://github.com/oliveres/node-red-contrib-levoit-purifier) ([v0.3.1](https://github.com/oliveres/node-red-contrib-levoit-purifier/releases/tag/v0.3.1), 1 month ago)
 
 
 
