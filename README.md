@@ -13,10 +13,10 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) (3 days ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) (4 days ago)
 
 AI Coding Agent with tools, MCP, and skills
-### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (4 days ago)
+### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (5 days ago)
 
 Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
 ### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (1 week ago)
@@ -47,12 +47,12 @@ VPN client in a thin Docker container for multiple VPN providers, written in Go,
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.8](https://github.com/openclaw/openclaw/releases/tag/v2026.12.8), 1 day ago)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.9](https://github.com/openclaw/openclaw/releases/tag/v2026.12.9), 1 day ago)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.56.0](https://github.com/joaompinto/janito/releases/tag/v4.56.0), 2 days ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.56.0](https://github.com/joaompinto/janito/releases/tag/v4.56.0), 3 days ago)
 
 AI Coding Agent with tools, MCP, and skills
 
