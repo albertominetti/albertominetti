@@ -13,25 +13,28 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
-### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) (1 day ago)
+### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) (2 days ago)
 
-Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
-### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (1 day ago)
+A powerful AI keyboard for reliable speech transcription
+### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (2 days ago)
 
 Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
-### [albertominetti/order-book](https://github.com/albertominetti/order-book) (2 days ago)
+### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) (2 days ago)
+
+Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+### [albertominetti/order-book](https://github.com/albertominetti/order-book) (3 days ago)
 
 In-memory multi-instrument order book / matching engine with a Spring Boot 4 REST API: one matching engine per symbol, price-time priority, limit and market orders, partial fills, cancel, book snapshot.
-### [albertominetti/graal-sprout](https://github.com/albertominetti/graal-sprout) (2 days ago)
-
-Scaffolding seed for Java 25 &#43; Spring Boot projects that build JVM and GraalVM native images
-### [joaompinto/janito](https://github.com/joaompinto/janito) (2 days ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) (3 days ago)
 
 AI Coding Agent with tools, MCP, and skills
-### [meta-hackers/fairbuy](https://github.com/meta-hackers/fairbuy) (2 days ago)
+### [albertominetti/graal-sprout](https://github.com/albertominetti/graal-sprout) (3 days ago)
+
+Scaffolding seed for Java 25 &#43; Spring Boot projects that build JVM and GraalVM native images
+### [meta-hackers/fairbuy](https://github.com/meta-hackers/fairbuy) (3 days ago)
 
 AI shopping research: describe what you need, refine preferences, and compare source-backed products and seller offers. Meta Hackathon project.
-### [albertominetti/python-notebooks](https://github.com/albertominetti/python-notebooks) (3 days ago)
+### [albertominetti/python-notebooks](https://github.com/albertominetti/python-notebooks) (4 days ago)
 
 Rolling returns in 5 years, using reference currency and distributions
 ### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (1 week ago)
@@ -40,31 +43,33 @@ Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Ch
 ### [albertominetti/telegram-print-bot](https://github.com/albertominetti/telegram-print-bot) (1 week ago)
 
 Telegram bot that prints via CUPS
-### [albertominetti/adventofcode2026](https://github.com/albertominetti/adventofcode2026) (1 week ago)
-
-Advent of Code 2026 solutions in Python
 
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.2.0](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.2.0), today)
-
-Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
-
-
-### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.57.0](https://github.com/joaompinto/janito/releases/tag/v4.57.0), 1 day ago)
-
-AI Coding Agent with tools, MCP, and skills
-
-
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.11](https://github.com/openclaw/openclaw/releases/tag/v2026.12.11), 1 day ago)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.12](https://github.com/openclaw/openclaw/releases/tag/v2026.12.12), 1 day ago)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 
-### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v1.0.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0), 1 day ago)
+### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.2.0](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.2.0), 1 day ago)
+
+Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
+
+
+### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.57.0](https://github.com/joaompinto/janito/releases/tag/v4.57.0), 2 days ago)
+
+AI Coding Agent with tools, MCP, and skills
+
+
+### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v1.0.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0), 2 days ago)
 
 Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+
+
+### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) ([v6.5.1](https://github.com/DevEmperor/DictateKeyboard/releases/tag/v6.5.1), 2 weeks ago)
+
+A powerful AI keyboard for reliable speech transcription
 
 
 ### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4-rc2](https://github.com/passteque/gluetun/releases/tag/v3.41.4-rc2), 3 weeks ago)
@@ -85,7 +90,6 @@ AI shopping research: describe what you need, refine preferences, and compare so
 ### [joaompinto/janitoold](https://github.com/joaompinto/janitoold) ([v4.46.0](https://github.com/joaompinto/janitoold/releases/tag/v4.46.0), 2 months ago)
 
 Minimalistic LLM Client
-
 
 
 
