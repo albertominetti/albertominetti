@@ -13,25 +13,25 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
-### [albertominetti/graal-sprout](https://github.com/albertominetti/graal-sprout) (2 days ago)
+### [albertominetti/graal-sprout](https://github.com/albertominetti/graal-sprout) (3 days ago)
 
 Scaffolding seed for Java 25 &#43; Spring Boot projects that build JVM and GraalVM native images
-### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (3 days ago)
+### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (4 days ago)
 
 Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
-### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) (5 days ago)
+### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) (6 days ago)
 
 A powerful AI keyboard for reliable speech transcription
-### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) (5 days ago)
+### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) (6 days ago)
 
 Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
-### [albertominetti/order-book](https://github.com/albertominetti/order-book) (6 days ago)
+### [albertominetti/order-book](https://github.com/albertominetti/order-book) (1 week ago)
 
 In-memory multi-instrument order book / matching engine with a Spring Boot 4 REST API: one matching engine per symbol, price-time priority, limit and market orders, partial fills, cancel, book snapshot.
-### [joaompinto/janito](https://github.com/joaompinto/janito) (6 days ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) (1 week ago)
 
 AI Coding Agent with tools, MCP, and skills
-### [meta-hackers/fairbuy](https://github.com/meta-hackers/fairbuy) (6 days ago)
+### [meta-hackers/fairbuy](https://github.com/meta-hackers/fairbuy) (1 week ago)
 
 AI shopping research: describe what you need, refine preferences, and compare source-backed products and seller offers. Meta Hackathon project.
 ### [albertominetti/python-notebooks](https://github.com/albertominetti/python-notebooks) (1 week ago)
@@ -47,22 +47,22 @@ Telegram bot that prints via CUPS
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.15](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15), 1 day ago)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.18-beta.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2), 1 day ago)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 
-### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.2.0](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.2.0), 4 days ago)
+### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.2.0](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.2.0), 5 days ago)
 
 Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
 
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.57.0](https://github.com/joaompinto/janito/releases/tag/v4.57.0), 5 days ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.57.0](https://github.com/joaompinto/janito/releases/tag/v4.57.0), 6 days ago)
 
 AI Coding Agent with tools, MCP, and skills
 
 
-### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v1.0.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0), 5 days ago)
+### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v1.0.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.0.0), 6 days ago)
 
 Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 
@@ -72,7 +72,7 @@ Rust GUI components for building fantastic cross-platform desktop application by
 A powerful AI keyboard for reliable speech transcription
 
 
-### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4-rc2](https://github.com/passteque/gluetun/releases/tag/v3.41.4-rc2), 4 weeks ago)
+### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4-rc2](https://github.com/passteque/gluetun/releases/tag/v3.41.4-rc2), 1 month ago)
 
 VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.
 
