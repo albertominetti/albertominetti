@@ -47,7 +47,7 @@ Telegram bot that prints via CUPS
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.15](https://github.com/openclaw/openclaw/releases/tag/v2026.12.15), 1 day ago)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.18-beta.2](https://github.com/openclaw/openclaw/releases/tag/v2026.12.18-beta.2), today)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
