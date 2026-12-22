@@ -13,13 +13,13 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) (2 days ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) (3 days ago)
 
 AI Coding Agent with tools, MCP, and skills
-### [albertominetti/graal-sprout](https://github.com/albertominetti/graal-sprout) (5 days ago)
+### [albertominetti/graal-sprout](https://github.com/albertominetti/graal-sprout) (6 days ago)
 
 Scaffolding seed for Java 25 &#43; Spring Boot projects that build JVM and GraalVM native images
-### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (6 days ago)
+### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (1 week ago)
 
 Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
 ### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) (1 week ago)
@@ -47,27 +47,27 @@ Telegram bot that prints via CUPS
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.11.34](https://github.com/openclaw/openclaw/releases/tag/v2026.11.34), 1 day ago)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.18](https://github.com/openclaw/openclaw/releases/tag/v2026.12.18), 1 day ago)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 
-### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.2.1](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.2.1), 1 day ago)
-
-Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
-
-
-### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v1.1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.1.0), 1 day ago)
-
-Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
-
-
-### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.57.0](https://github.com/joaompinto/janito/releases/tag/v4.57.0), 1 week ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.58.0](https://github.com/joaompinto/janito/releases/tag/v4.58.0), 1 day ago)
 
 AI Coding Agent with tools, MCP, and skills
 
 
-### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) ([v6.5.1](https://github.com/DevEmperor/DictateKeyboard/releases/tag/v6.5.1), 2 weeks ago)
+### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.2.1](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.2.1), 2 days ago)
+
+Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
+
+
+### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v1.1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.1.0), 2 days ago)
+
+Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
+
+
+### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) ([v6.5.1](https://github.com/DevEmperor/DictateKeyboard/releases/tag/v6.5.1), 3 weeks ago)
 
 A powerful AI keyboard for reliable speech transcription
 
