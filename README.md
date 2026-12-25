@@ -13,7 +13,10 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) (4 days ago)
+### [alfiosalanitri/wireguard-client-connection-notification](https://github.com/alfiosalanitri/wireguard-client-connection-notification) (1 day ago)
+
+Receive notifications via Telegram or Gotify whenever a client connects or disconnects from a WireGuard tunnel.
+### [joaompinto/janito](https://github.com/joaompinto/janito) (1 day ago)
 
 AI Coding Agent with tools, MCP, and skills
 ### [albertominetti/graal-sprout](https://github.com/albertominetti/graal-sprout) (1 week ago)
@@ -24,7 +27,7 @@ Scaffolding seed for Java 25 &#43; Spring Boot projects that build JVM and Graal
 Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
 ### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) (1 week ago)
 
-A powerful AI keyboard for reliable speech transcription
+Android keyboard that writes down what you say, in any app: with the speech service of your choice or offline on the phone
 ### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) (1 week ago)
 
 Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
@@ -34,42 +37,39 @@ In-memory multi-instrument order book / matching engine with a Spring Boot 4 RES
 ### [meta-hackers/fairbuy](https://github.com/meta-hackers/fairbuy) (1 week ago)
 
 AI shopping research: describe what you need, refine preferences, and compare source-backed products and seller offers. Meta Hackathon project.
-### [albertominetti/python-notebooks](https://github.com/albertominetti/python-notebooks) (1 week ago)
+### [albertominetti/python-notebooks](https://github.com/albertominetti/python-notebooks) (2 weeks ago)
 
 Rolling returns in 5 years, using reference currency and distributions
-### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (2 weeks ago)
+### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (3 weeks ago)
 
 Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
-### [albertominetti/telegram-print-bot](https://github.com/albertominetti/telegram-print-bot) (3 weeks ago)
-
-Telegram bot that prints via CUPS
 
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.20](https://github.com/openclaw/openclaw/releases/tag/v2026.12.20), today)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.21](https://github.com/openclaw/openclaw/releases/tag/v2026.12.21), 1 day ago)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.58.0](https://github.com/joaompinto/janito/releases/tag/v4.58.0), 2 days ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.58.0](https://github.com/joaompinto/janito/releases/tag/v4.58.0), 4 days ago)
 
 AI Coding Agent with tools, MCP, and skills
 
 
-### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.2.1](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.2.1), 3 days ago)
+### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.2.1](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.2.1), 5 days ago)
 
 Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
 
 
-### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v1.1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.1.0), 3 days ago)
+### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v1.1.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.1.0), 5 days ago)
 
 Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 
 
 ### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) ([v6.5.1](https://github.com/DevEmperor/DictateKeyboard/releases/tag/v6.5.1), 3 weeks ago)
 
-A powerful AI keyboard for reliable speech transcription
+Android keyboard that writes down what you say, in any app: with the speech service of your choice or offline on the phone
 
 
 ### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4-rc2](https://github.com/passteque/gluetun/releases/tag/v3.41.4-rc2), 1 month ago)
