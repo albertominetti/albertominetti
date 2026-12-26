@@ -47,6 +47,11 @@ Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Ch
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
+### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4](https://github.com/passteque/gluetun/releases/tag/v3.41.4), today)
+
+VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.
+
+
 ### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.21](https://github.com/openclaw/openclaw/releases/tag/v2026.12.21), 1 day ago)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
@@ -70,11 +75,6 @@ Rust GUI components for building fantastic cross-platform desktop application by
 ### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) ([v6.5.1](https://github.com/DevEmperor/DictateKeyboard/releases/tag/v6.5.1), 3 weeks ago)
 
 Android keyboard that writes down what you say, in any app: with the speech service of your choice or offline on the phone
-
-
-### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4-rc2](https://github.com/passteque/gluetun/releases/tag/v3.41.4-rc2), 1 month ago)
-
-VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.
 
 
 ### [oliveres/node-red-contrib-levoit-purifier](https://github.com/oliveres/node-red-contrib-levoit-purifier) ([v0.3.1](https://github.com/oliveres/node-red-contrib-levoit-purifier/releases/tag/v0.3.1), 1 month ago)
