@@ -13,19 +13,19 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) (3 days ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) (4 days ago)
 
 AI Coding Agent with tools, MCP, and skills
-### [alfiosalanitri/wireguard-client-connection-notification](https://github.com/alfiosalanitri/wireguard-client-connection-notification) (4 days ago)
+### [alfiosalanitri/wireguard-client-connection-notification](https://github.com/alfiosalanitri/wireguard-client-connection-notification) (5 days ago)
 
 Receive notifications via Telegram or Gotify whenever a client connects or disconnects from a WireGuard tunnel.
-### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (5 days ago)
+### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (6 days ago)
 
 Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
 ### [albertominetti/graal-sprout](https://github.com/albertominetti/graal-sprout) (1 week ago)
 
 Scaffolding seed for Java 25 &#43; Spring Boot projects that build JVM and GraalVM native images
-### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (1 week ago)
+### [insider-cluster/outsiders-agent](https://github.com/insider-cluster/outsiders-agent) (2 weeks ago)
 
 Autonomous agent that turns SEC Form 4 insider buying into explained Telegram signals. Runs on Fly.io Sprites. Built for Hacksgiving 2026.
 ### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) (2 weeks ago)
@@ -47,22 +47,32 @@ Rolling returns in 5 years, using reference currency and distributions
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.24-beta.3](https://github.com/openclaw/openclaw/releases/tag/v2026.12.24-beta.3), 1 day ago)
+### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) ([v6.6.0](https://github.com/DevEmperor/DictateKeyboard/releases/tag/v6.6.0), 1 day ago)
+
+Android keyboard that writes down what you say, in any app: with the speech service of your choice or offline on the phone
+
+
+### [alfiosalanitri/wireguard-client-connection-notification](https://github.com/alfiosalanitri/wireguard-client-connection-notification) ([v1.0.0](https://github.com/alfiosalanitri/wireguard-client-connection-notification/releases/tag/v1.0.0), 1 day ago)
+
+Receive notifications via Telegram or Gotify whenever a client connects or disconnects from a WireGuard tunnel.
+
+
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.23](https://github.com/openclaw/openclaw/releases/tag/v2026.12.23), 1 day ago)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 
-### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v1.2.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.2.0), 1 day ago)
+### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v1.2.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.2.0), 2 days ago)
 
 Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.59.0](https://github.com/joaompinto/janito/releases/tag/v4.59.0), 3 days ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.59.0](https://github.com/joaompinto/janito/releases/tag/v4.59.0), 4 days ago)
 
 AI Coding Agent with tools, MCP, and skills
 
 
-### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4](https://github.com/passteque/gluetun/releases/tag/v3.41.4), 3 days ago)
+### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4](https://github.com/passteque/gluetun/releases/tag/v3.41.4), 4 days ago)
 
 VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.
 
@@ -70,11 +80,6 @@ VPN client in a thin Docker container for multiple VPN providers, written in Go,
 ### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) ([v0.2.1](https://github.com/pbozzay/owlet-dashboard/releases/tag/v0.2.1), 1 week ago)
 
 Local Owlet Dream Sock and Smart Sock history dashboard with FastAPI, SQLite, Chart.js, and Cloudflare Tunnel support
-
-
-### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) ([v6.5.1](https://github.com/DevEmperor/DictateKeyboard/releases/tag/v6.5.1), 3 weeks ago)
-
-Android keyboard that writes down what you say, in any app: with the speech service of your choice or offline on the phone
 
 
 ### [oliveres/node-red-contrib-levoit-purifier](https://github.com/oliveres/node-red-contrib-levoit-purifier) ([v0.3.1](https://github.com/oliveres/node-red-contrib-levoit-purifier/releases/tag/v0.3.1), 1 month ago)
@@ -90,7 +95,6 @@ AI shopping research: describe what you need, refine preferences, and compare so
 ### [joaompinto/janitoold](https://github.com/joaompinto/janitoold) ([v4.46.0](https://github.com/joaompinto/janitoold/releases/tag/v4.46.0), 2 months ago)
 
 Minimalistic LLM Client
-
 
 
 > Shout-out to [@muesli](https://github.com/muesli) for [markscribe](https://github.com/muesli/markscribe), which auto-generates this README.
