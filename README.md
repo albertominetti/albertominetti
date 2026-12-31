@@ -13,10 +13,10 @@ My public repositories showcase hands-on work in LLM tooling (such as [Janito](h
 
 ## Some things I've been working on...
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) (5 days ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) (6 days ago)
 
 AI Coding Agent with tools, MCP, and skills
-### [alfiosalanitri/wireguard-client-connection-notification](https://github.com/alfiosalanitri/wireguard-client-connection-notification) (6 days ago)
+### [alfiosalanitri/wireguard-client-connection-notification](https://github.com/alfiosalanitri/wireguard-client-connection-notification) (1 week ago)
 
 Receive notifications via Telegram or Gotify whenever a client connects or disconnects from a WireGuard tunnel.
 ### [pbozzay/owlet-dashboard](https://github.com/pbozzay/owlet-dashboard) (1 week ago)
@@ -47,32 +47,32 @@ Rolling returns in 5 years, using reference currency and distributions
 ## Some repos (other than my own) with releases I've contributed to recently...
 
 
-### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) ([wear-v6.6.0-w5](https://github.com/DevEmperor/DictateKeyboard/releases/tag/wear-v6.6.0-w5), 1 day ago)
-
-Android keyboard that writes down what you say, in any app: with the speech service of your choice or offline on the phone
-
-
-### [alfiosalanitri/wireguard-client-connection-notification](https://github.com/alfiosalanitri/wireguard-client-connection-notification) ([v1.0.0](https://github.com/alfiosalanitri/wireguard-client-connection-notification/releases/tag/v1.0.0), 2 days ago)
-
-Receive notifications via Telegram or Gotify whenever a client connects or disconnects from a WireGuard tunnel.
-
-
-### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.12.23](https://github.com/openclaw/openclaw/releases/tag/v2026.12.23), 2 days ago)
+### [openclaw/openclaw](https://github.com/openclaw/openclaw) ([v2026.11.36](https://github.com/openclaw/openclaw/releases/tag/v2026.11.36), 1 day ago)
 
 The AI that really does things. Any OS. Any Platform. The lobster way. 🦞 
 
 
-### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v1.2.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.2.0), 3 days ago)
+### [DevEmperor/DictateKeyboard](https://github.com/DevEmperor/DictateKeyboard) ([wear-v6.6.0-w5](https://github.com/DevEmperor/DictateKeyboard/releases/tag/wear-v6.6.0-w5), 2 days ago)
+
+Android keyboard that writes down what you say, in any app: with the speech service of your choice or offline on the phone
+
+
+### [alfiosalanitri/wireguard-client-connection-notification](https://github.com/alfiosalanitri/wireguard-client-connection-notification) ([v1.0.0](https://github.com/alfiosalanitri/wireguard-client-connection-notification/releases/tag/v1.0.0), 3 days ago)
+
+Receive notifications via Telegram or Gotify whenever a client connects or disconnects from a WireGuard tunnel.
+
+
+### [longbridge/gpui-kit](https://github.com/longbridge/gpui-kit) ([v1.2.0](https://github.com/longbridge/gpui-kit/releases/tag/v1.2.0), 4 days ago)
 
 Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 
 
-### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.59.0](https://github.com/joaompinto/janito/releases/tag/v4.59.0), 5 days ago)
+### [joaompinto/janito](https://github.com/joaompinto/janito) ([v4.59.0](https://github.com/joaompinto/janito/releases/tag/v4.59.0), 6 days ago)
 
 AI Coding Agent with tools, MCP, and skills
 
 
-### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4](https://github.com/passteque/gluetun/releases/tag/v3.41.4), 5 days ago)
+### [passteque/gluetun](https://github.com/passteque/gluetun) ([v3.41.4](https://github.com/passteque/gluetun/releases/tag/v3.41.4), 6 days ago)
 
 VPN client in a thin Docker container for multiple VPN providers, written in Go, and using OpenVPN or Wireguard, DNS over TLS, with a few proxy servers built-in.
 
